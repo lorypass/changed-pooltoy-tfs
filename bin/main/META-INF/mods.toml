@@ -1,0 +1,34 @@
+modLoader="javafml"
+loaderVersion="[40,)"
+license="MIT License"
+
+[[mods]]
+modId="changed_pooltoy_tfs"
+version="0.1"
+displayName="Changed pooltoy tfs"
+credits="LTXProgrammer for Changed mod"
+logoFile="logo.png"
+authors="lorypass"
+description="test"
+
+[[dependencies.changed_pooltoy_tfs]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.18.2]"
+    ordering="NONE"
+    side="BOTH"
+
+
+[[dependencies.changed_pooltoy_tfs]]
+    modId="changed"
+    mandatory=true
+    versionRange="[0.14.1c,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.changed_pooltoy_tfs]]
+    modId="jei"
+    mandatory=false
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
